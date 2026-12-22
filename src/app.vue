@@ -21,7 +21,7 @@
 
 <style lang="css" scoped>
 .header {
-  background: white;
+  background: var(--color-surface);
   box-shadow: 0 2px 12px var(--color-shadow);
 }
 
